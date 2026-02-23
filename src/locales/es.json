@@ -2819,9 +2819,11 @@
       }
     },
     "success": {
-      "title": "Tu sitio esta en linea!",
-      "description": "Tu pagina profesional de concesionaria esta lista en:",
-      "visitSite": "Visitar Mi Sitio",
+      "title": "Perfil Creado con Exito!",
+      "description": "Tu concesionaria ha sido registrada. Tu URL personalizada:",
+      "urlStatus": "URL reservada — activacion en proceso",
+      "urlNote": "Tu sitio en este dominio estara disponible pronto. Por ahora, gestiona tu inventario desde el dashboard.",
+      "goDashboard": "Ir al Dashboard",
       "addVehicles": "Agregar Mi Primer Vehiculo"
     },
     "requiresLogin": "Inicia sesion para crear tu concesionaria"

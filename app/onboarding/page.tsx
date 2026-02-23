@@ -32,8 +32,9 @@ import {
   Upload,
   AlertCircle,
   Rocket,
-  ExternalLink,
+  Clock,
   Car,
+  LayoutDashboard,
 } from 'lucide-react';
 
 interface OnboardingData {
@@ -218,19 +219,29 @@ export default function OnboardingPage() {
             <p className="text-gray-500 dark:text-gray-400 mb-4">
               {t('success.description')}
             </p>
-            <p className="text-am-orange font-bold text-lg mb-8 break-all">
-              {successUrl}
+
+            {/* URL reservada — estado pendiente, no activa aún */}
+            <div className="mb-2 px-4 py-3 rounded-xl bg-gray-100 dark:bg-am-blue/10 border border-gray-200 dark:border-am-blue/20">
+              <p className="text-am-orange font-bold text-base break-all mb-1">
+                {successUrl}
+              </p>
+              <span className="inline-flex items-center gap-1.5 text-xs text-amber-600 dark:text-amber-400 font-medium">
+                <Clock className="w-3.5 h-3.5" />
+                {t('success.urlStatus')}
+              </span>
+            </div>
+            <p className="text-xs text-gray-400 dark:text-gray-500 mb-8 leading-relaxed">
+              {t('success.urlNote')}
             </p>
+
             <div className="flex flex-col gap-3">
-              <a
-                href={successUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-am-orange to-am-orange-light text-white px-6 py-3.5 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all hover:-translate-y-0.5"
+              <button
+                onClick={() => router.push('/dashboard')}
+                className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-am-blue to-am-blue-light text-white px-6 py-3.5 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all hover:-translate-y-0.5"
               >
-                <ExternalLink className="w-5 h-5" />
-                {t('success.visitSite')}
-              </a>
+                <LayoutDashboard className="w-5 h-5" />
+                {t('success.goDashboard')}
+              </button>
               <button
                 onClick={() => router.push('/inventory')}
                 className="inline-flex items-center justify-center gap-2 glass-button px-6 py-3.5 rounded-xl font-bold"

@@ -2819,9 +2819,11 @@
       }
     },
     "success": {
-      "title": "Your site is live!",
-      "description": "Your professional dealership page is ready at:",
-      "visitSite": "Visit My Site",
+      "title": "Profile Created Successfully!",
+      "description": "Your dealership has been registered. Your custom URL:",
+      "urlStatus": "URL reserved — activation in progress",
+      "urlNote": "Your site at this domain will be available soon. In the meantime, manage your inventory from the dashboard.",
+      "goDashboard": "Go to Dashboard",
       "addVehicles": "Add Your First Vehicle"
     },
     "requiresLogin": "Please sign in to create your dealership"
